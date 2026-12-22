@@ -1,0 +1,22 @@
+node_modules
+.next
+out
+*.tsbuildinfo
+next-env.d.ts
+
+# Kljucevi i postavke - ne idu na GitHub
+.env
+.env.local
+.env.production
+.env*.local
+.vercel
+
+# iOS - generise se automatski
+ios/App/App/public
+ios/App/App/capacitor.config.json
+ios/App/App/config.xml
+
+# Personal setup notes (kept locally, not published)
+PRVA-VERZIJA.md
+APP-STORE.md
+docs/UPUTSTVO.md

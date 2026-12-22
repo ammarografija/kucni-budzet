@@ -1,0 +1,7 @@
+ios
+app-store-screenshots
+resources
+node_modules
+.next
+out
+*.md
